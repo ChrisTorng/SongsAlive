@@ -2,7 +2,7 @@
 
 ![Project preview](docs/project-preview.webp)
 
-使用靜音示範素材的實際段落切換介面。
+Actual section-selection interface using a silent demonstration fixture.
 
 Live remix YouTube song sections. Designed for church worship service. Jump directly to a verse, chorus, intro or interlude. Use dual screens to show the full-screen player on the projection screen.
 
