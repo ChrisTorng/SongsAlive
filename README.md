@@ -1,5 +1,9 @@
 # [SongsAlive](https://christorng.idv.tw/SongsAlive/src/)
 
+![Project preview](docs/project-preview.webp)
+
+使用靜音示範素材的實際段落切換介面。
+
 Live remix YouTube song sections. Designed for church worship service. Jump directly to a verse, chorus, intro or interlude. Use dual screens to show the full-screen player on the projection screen.
 
 [Live demo](https://christorng.idv.tw/SongsAlive/src/). Request new songs using [Issues](https://github.com/ChrisTorng/SongsAlive/issues).
